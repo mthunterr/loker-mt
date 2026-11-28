@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "jobs": [
     {
       "program": "Management Trainee Distribution Development",
@@ -9,7 +9,7 @@
       "info": "Program pengembangan di bidang penjualan dan distribusi: kunjungan outlet, pengembangan jaringan distribusi, pemantauan target penjualan, analisis pasar, dan supervisi tim sales. Pendaftaran melalui portal karier Unair.",
       "deadline": "28 November 2026",
       "iso": "2026-11-28",
-      "status": "Masih buka, tutup besok (khusus alumni Unair)",
+      "status": "Sudah tutup 28 November 2026 (khusus alumni Unair)",
       "link": "https://career.unair.ac.id",
       "sumber": "https://optika.id/2026/11/23/pt-sejati-group-buka-lowongan-kerja-management-trainee-fresh-graduate-unair-bisa-mendaftar/",
       "sektor": "FMCG & Distribusi",
@@ -21,14 +21,33 @@
       "cek": false
     },
     {
+      "program": "LEAD Management Trainee (LEAD 2027)",
+      "perusahaan": "Gunung Sewu Group (Gunung Sewu Kencana)",
+      "tentang": "Grup usaha Indonesia sejak 1953 yang bergerak di bidang pangan, asuransi (Sequis), properti, dan manufaktur.",
+      "syarat": "Lulusan S1 atau S2 semua jurusan dengan IPK minimal 3,50; fresh graduate dengan pengalaman magang atau profesional dengan pengalaman kerja maksimal 2 tahun; fasih berbahasa Indonesia dan Inggris; bersedia ditempatkan di luar Jakarta.",
+      "info": "Program 24 bulan: bulan 1–2 business bootcamp (300+ jam) dan penugasan nyata, bulan 3–24 tiga rotasi lintas unit bisnis, dengan coaching dan mentoring. Jalur cepat menuju posisi Junior Manager dalam 24 bulan.",
+      "deadline": "29 November 2026",
+      "iso": "2026-11-29",
+      "status": "Masih buka, tutup hari ini",
+      "link": "https://www.kalibrr.com/id-ID/c/gunung-sewu-group/jobs/271435/gunung-sewu-lead-management-trainee-3",
+      "sumber": "https://www.kalibrr.com/id-ID/c/gunung-sewu-group/jobs/271435/gunung-sewu-lead-management-trainee-3",
+      "sektor": "FMCG & Distribusi",
+      "tags": [
+        "S1/S2",
+        "IPK ≥ 3,50",
+        "Maks. 2 thn pengalaman"
+      ],
+      "cek": false
+    },
+    {
       "program": "Management Development Program (MDP) – BCA MT Program 2026 Batch 2",
       "perusahaan": "PT Bank Central Asia Tbk (BCA)",
       "tentang": "Bank swasta terbesar di Indonesia berdasarkan aset dan kapitalisasi pasar, dengan layanan perbankan ritel, transaksi, dan korporasi.",
       "syarat": "WNI; mahasiswa tingkat akhir atau fresh graduate; minimal S1 semua jurusan dengan IPK minimal 3,00; usia maksimal 24 tahun untuk S1 dan 26 tahun untuk S2; mampu berbahasa Inggris lisan dan tulisan; memiliki kemampuan komunikasi, analytical thinking, interpersonal, dan leadership; bersedia ditempatkan di seluruh Indonesia.",
       "info": "Program pengembangan intensif dengan training dan mentoring di berbagai fungsi perbankan untuk menyiapkan calon pemimpin BCA. Peserta mendapat tunjangan selama pendidikan.",
-      "deadline": "30 November 2026, pukul 23.59 WIB",
+      "deadline": "30 November 2026, pukul 23.59 WIB (Kalibrr BCA menyebut 30 Desember 2026)",
       "iso": "2026-11-30",
-      "status": "Masih buka (diperpanjang dari 31 Oktober 2026)",
+      "status": "Perlu dicek: portal resmi BCA menampilkan \"job saat ini tidak tersedia\", Kalibrr menyebut batas 30 Desember 2026",
       "link": "https://karir.bca.co.id/candidate/id/career/management-development-program-mdp",
       "sumber": "https://www.temankarir.com/2026/10/lowongan-bca-mdp-wmp-2026.html",
       "sektor": "Perbankan",
@@ -37,7 +56,7 @@
         "IPK ≥ 3,00",
         "Usia ≤ 24 (S1)"
       ],
-      "cek": false
+      "cek": true
     },
     {
       "program": "MUF Management Trainee (MMT) 2027",
@@ -64,11 +83,11 @@
       "tentang": "Bank swasta terbesar di Indonesia berdasarkan aset dan kapitalisasi pasar, dengan layanan perbankan ritel, transaksi, dan korporasi.",
       "syarat": "WNI; mahasiswa tingkat akhir atau fresh graduate; minimal S1 semua jurusan dengan IPK minimal 3,00; usia maksimal 24 tahun untuk S1 dan 26 tahun untuk S2; mampu berbahasa Inggris; berminat pada bidang investasi dan wealth management; memiliki kemampuan analitis dan problem solving; bersedia ditempatkan di seluruh Indonesia.",
       "info": "Program satu tahun di bidang investasi dan wealth management. Lulusan program diangkat sebagai karyawan tetap dan berkarier sebagai Wealth Specialist di kantor cabang BCA.",
-      "deadline": "30 November 2026 (IDN Times menyebut 31 Desember 2026)",
+      "deadline": "30 November 2026 (Kalibrr BCA menyebut 30 Desember 2026)",
       "iso": "2026-11-30",
-      "status": "Perlu dicek: sumber berbeda soal deadline",
+      "status": "Perlu dicek: sumber berbeda soal deadline (30 November vs 30 Desember 2026)",
       "link": "https://karir.bca.co.id/candidate/id/career/wealth-management-program-wmp",
-      "sumber": "https://www.temankarir.com/2026/10/lowongan-bca-mdp-wmp-2026.html",
+      "sumber": "https://www.kalibrr.com/id-ID/c/bank-central-asia-1/jobs/216467/wealth-management-program-wmp",
       "sektor": "Perbankan",
       "tags": [
         "S1/S2",
@@ -78,6 +97,44 @@
       "cek": true
     },
     {
+      "program": "Graduate Development Program – TikTok Shop E-commerce Indonesia (2027 Start)",
+      "perusahaan": "TikTok (grup ByteDance) – TikTok Shop Indonesia",
+      "tentang": "Platform video pendek global milik ByteDance; TikTok Shop adalah layanan e-commerce-nya yang di Indonesia beroperasi bersama Tokopedia.",
+      "syarat": "Lulusan S1 semua jurusan (sudah lulus atau segera lulus), diutamakan analitik, IT, keuangan, atau ekonomi; pengalaman kerja penuh waktu maksimal 1 tahun per batas pendaftaran; berdomisili di Indonesia atau negara Asia Tenggara yang memenuhi syarat; diutamakan pengalaman magang di e-commerce atau konsultan serta kemampuan Excel, SQL, atau dashboard; maksimal melamar 2 posisi.",
+      "info": "Program karyawan tetap penuh waktu selama 18 bulan dengan 3–4 rotasi (Acquisition & Incubation, Category & Creator Growth, Campaign Management, Platform Ops/BI) dan mentor di setiap rotasi. Mulai Januari–Juni 2027. Seleksi: tes online, wawancara HR, studi kasus, wawancara business leader.",
+      "deadline": "30 November 2026 (GradConnection menyebut pukul 13.59, zona waktu tidak jelas)",
+      "iso": "2026-11-30",
+      "status": "Masih buka, tutup besok; daftar secepatnya",
+      "link": "https://lifeattiktok.com/earlycareers/sea-ecdp",
+      "sumber": "https://lifeattiktok.com/earlycareers/sea-ecdp",
+      "sektor": "Ritel",
+      "tags": [
+        "S1",
+        "Maks. 1 thn pengalaman",
+        "18 bulan"
+      ],
+      "cek": false
+    },
+    {
+      "program": "Accelerated Development Program – TikTok Shop E-commerce Indonesia (2027 Start)",
+      "perusahaan": "TikTok (grup ByteDance) – TikTok Shop Indonesia",
+      "tentang": "Platform video pendek global milik ByteDance; TikTok Shop adalah layanan e-commerce-nya yang di Indonesia beroperasi bersama Tokopedia.",
+      "syarat": "Lulusan S2 atau MBA, diutamakan dari universitas luar negeri atau universitas terkemuka di Indonesia; pengalaman kerja tidak wajib, diutamakan magang di e-commerce, teknologi, strategi, konsultan, atau investasi; mencantumkan ketersediaan dan tanggal kelulusan di CV; maksimal melamar 2 posisi.",
+      "info": "Program karyawan penuh waktu sejak hari pertama selama 18–24 bulan dengan rotasi di BI & Platform Strategy, Category Strategy, Special Projects, dan Category Ops. Onboarding Juni 2027.",
+      "deadline": "30 November 2026 (GradConnection menyebut pukul 13.59, zona waktu tidak jelas)",
+      "iso": "2026-11-30",
+      "status": "Masih buka, tutup besok; daftar secepatnya",
+      "link": "https://lifeattiktok.com/earlycareers/sea-ecdp",
+      "sumber": "https://au.gradconnection.com/employers/tiktok/jobs/tiktok-accelerated-development-program-e-commerce-indonesia-2027-start-3/",
+      "sektor": "Ritel",
+      "tags": [
+        "S2/MBA",
+        "Fresh graduate",
+        "18–24 bulan"
+      ],
+      "cek": false
+    },
+    {
       "program": "New Officer Development Program (ODP)",
       "perusahaan": "PT Bank Syariah Indonesia Tbk (BSI)",
       "tentang": "Bank syariah terbesar di Indonesia, hasil penggabungan bank-bank syariah milik BUMN pada 2021.",
@@ -85,7 +142,7 @@
       "info": "Program pengembangan calon pemimpin dengan fokus strategi bisnis perbankan, transformasi organisasi, manajemen risiko, inovasi produk, dan kepemimpinan. Seleksi tatap muka dilaksanakan di Jakarta.",
       "deadline": "6 Desember 2026",
       "iso": "2026-12-06",
-      "status": "Masih buka (dibuka 19 November 2026)",
+      "status": "Masih buka (dibuka 19 November 2026, tutup 6 Desember 2026)",
       "link": "https://jobs.talentics.id/pt-bank-syariah-indonesia-tbk?tab=jobs",
       "sumber": "https://www.liputan6.com/bisnis/read/8339131/ada-tiga-lowongan-kerja-di-bsi-cek-posisi-hingga-syarat",
       "sektor": "Perbankan",
@@ -104,7 +161,7 @@
       "info": "Program untuk peran bisnis: pengelolaan hubungan nasabah, pengembangan portofolio, pemasaran, dan pencapaian target di unit bisnis BSI.",
       "deadline": "6 Desember 2026",
       "iso": "2026-12-06",
-      "status": "Masih buka (dibuka 19 November 2026)",
+      "status": "Masih buka (dibuka 19 November 2026, tutup 6 Desember 2026)",
       "link": "https://jobs.talentics.id/pt-bank-syariah-indonesia-tbk?tab=jobs",
       "sumber": "https://www.liputan6.com/bisnis/read/8339131/ada-tiga-lowongan-kerja-di-bsi-cek-posisi-hingga-syarat",
       "sektor": "Perbankan",
@@ -123,7 +180,7 @@
       "info": "Program pengembangan talenta teknologi untuk pengembangan sistem, digitalisasi proses bisnis, dan implementasi inovasi dalam transformasi perbankan BSI.",
       "deadline": "6 Desember 2026",
       "iso": "2026-12-06",
-      "status": "Masih buka (dibuka 19 November 2026)",
+      "status": "Masih buka (dibuka 19 November 2026, tutup 6 Desember 2026)",
       "link": "https://jobs.talentics.id/pt-bank-syariah-indonesia-tbk?tab=jobs",
       "sumber": "https://www.liputan6.com/bisnis/read/8339131/ada-tiga-lowongan-kerja-di-bsi-cek-posisi-hingga-syarat",
       "sektor": "Perbankan",
@@ -143,7 +200,7 @@
       "deadline": "16 Desember 2026",
       "iso": "2026-12-16",
       "status": "Masih buka",
-      "link": "https://www.kalibrr.com/c/toyota-astra-financial-services/jobs/273152/management-trainee-operations-batch-29",
+      "link": "https://www.kalibrr.com/id-ID/c/toyota-astra-financial-services/jobs/273152/management-trainee-operations-batch-29",
       "sumber": "https://www.kalibrr.com/c/toyota-astra-financial-services/jobs/273152/management-trainee-operations-batch-29",
       "sektor": "Pembiayaan & Asuransi",
       "tags": [
@@ -192,6 +249,25 @@
       "cek": false
     },
     {
+      "program": "Management Trainee Daihatsu Sales Operation (Administration Supervisor, Workshop Supervisor, Kepala Regu)",
+      "perusahaan": "PT Astra International Tbk – Daihatsu Sales Operation (Astra Daihatsu)",
+      "tentang": "Divisi penjualan dan layanan purnajual mobil Daihatsu di bawah Astra International, grup usaha terbesar di Indonesia.",
+      "syarat": "MT Administration Supervisor: S1 Ekonomi, Akuntansi, Manajemen, Keuangan, atau Administrasi; MT Workshop Supervisor: S1 Teknik Mesin, Elektro, Industri, atau terkait; MT Kepala Regu: minimal D3 Teknik Otomotif, Mesin, atau Elektro; fresh graduate atau pengalaman kerja maksimal 2 tahun; berminat di bidang otomotif dan menjadi pemimpin; kemampuan interpersonal, kepemimpinan, dan berorientasi target; bersedia ditempatkan di seluruh Indonesia.",
+      "info": "Tiga jalur management trainee untuk calon supervisor di jaringan penjualan dan bengkel Daihatsu. Pendaftaran lewat portal karier Astra.",
+      "deadline": "31 Desember 2026 (menurut bursaloker.id; belum terkonfirmasi di portal resmi)",
+      "iso": "2026-12-31",
+      "status": "Perlu dicek: portal resmi Astra tidak bisa dibuka, Dealls menandai MT Workshop Supervisor sudah ditutup",
+      "link": "https://career.astra.co.id/lowongan/lowongan-detail-page/13603/MT%20Administration%20Supervisor%20-%20DSO",
+      "sumber": "https://www.bursaloker.id/lowongan-astra-daihatsu-mt-administration-supervisor-indonesia-2026",
+      "sektor": "Manufaktur",
+      "tags": [
+        "D3/S1",
+        "Maks. 2 thn pengalaman",
+        "Seluruh Indonesia"
+      ],
+      "cek": true
+    },
+    {
       "program": "Management Trainee 2027",
       "perusahaan": "PT Asuransi Astra Buana (Asuransi Astra)",
       "tentang": "Perusahaan asuransi umum anak usaha Astra International, dikenal lewat produk Garda Oto.",
@@ -235,9 +311,9 @@
       "tentang": "Anak usaha Colgate-Palmolive, perusahaan consumer goods global pemilik merek pasta gigi Colgate, Palmolive, dan Protex.",
       "syarat": "Lulusan S1 atau S2 jurusan Commerce, International Business, atau Business Administration dengan IPK minimal 3,20; pengalaman kerja penuh waktu kurang dari 18 bulan (magang dan paruh waktu tidak dihitung); memiliki pengalaman kepemimpinan di kegiatan ekstrakurikuler; berminat pada FMCG, platform e-commerce (TikTok Shop, Shopee, Tokopedia, Lazada), digital marketing, dan perilaku konsumen; berpikir analitis, entrepreneurial, dan cepat belajar.",
       "info": "Program Xccelerate+ selama 24 bulan dengan rotasi di Customer Development, Retail Marketing, dan eCommerce, sebagai jalur cepat menuju manajemen bisnis komersial. Fokus pada kanal e-commerce Indonesia: strategi akun marketplace, kampanye dan promosi, live commerce, kreator, dan afiliasi. Lokasi Jakarta, sistem hybrid. Lowongan diunggah 6 Oktober 2026.",
-      "deadline": "Tidak dicantumkan (lowongan resmi masih aktif)",
+      "deadline": "Tidak dicantumkan (agregator menyebut listing berakhir 5 November)",
       "iso": null,
-      "status": "Masih buka; deadline tidak dicantumkan, daftar secepatnya",
+      "status": "Perlu dicek: kemungkinan sudah ditutup (agregator menyebut listing berakhir 5 November)",
       "link": "https://jobs.colgate.com/talentcommunity/apply/176128/?locale=en_GB",
       "sumber": "https://jobs.colgate.com/job/Jakarta-Commercial-Management-Trainee-%28eCommerce%29-JK/176128-en_GB/",
       "sektor": "FMCG & Distribusi",
@@ -245,6 +321,25 @@
         "S1/S2",
         "IPK ≥ 3,20",
         "Maks. 18 bln pengalaman"
+      ],
+      "cek": true
+    },
+    {
+      "program": "Management Trainee APP Group",
+      "perusahaan": "APP Group (Asia Pulp & Paper, Sinar Mas)",
+      "tentang": "Produsen pulp dan kertas terintegrasi milik grup Sinar Mas dengan operasi pabrik dan kehutanan di Indonesia.",
+      "syarat": "Fresh graduate S1 atau S2 semua jurusan; IPK minimal 3,50 dari skala 4,00; pengalaman kerja maksimal 2 tahun; mampu berbahasa Inggris dan/atau Mandarin lisan dan tulisan; menguasai Microsoft Office, terutama Excel; kemampuan interpersonal dan manajerial yang baik; bersedia ditempatkan di seluruh lokasi APP di Indonesia.",
+      "info": "Pelatihan intensif di kelas dan on-the-job training dengan exposure di Commercial, Mills Operations, Forestry, atau divisi pendukung. Lowongan resmi diunggah 2 September 2026.",
+      "deadline": "Tidak dicantumkan (lowongan resmi masih aktif)",
+      "iso": null,
+      "status": "Perlu dicek: deadline tidak dicantumkan di situs karier resmi",
+      "link": "https://careers.app.co.id/job/Others-Management-Trainee-APP-Group-Bant/50063544/",
+      "sumber": "https://careers.app.co.id/job/Others-Management-Trainee-APP-Group-Bant/50063544/",
+      "sektor": "Manufaktur",
+      "tags": [
+        "S1/S2",
+        "IPK ≥ 3,50",
+        "Maks. 2 thn pengalaman"
       ],
       "cek": true
     }
