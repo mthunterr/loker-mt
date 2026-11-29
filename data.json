@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "jobs": [
     {
       "program": "Management Trainee Distribution Development",
@@ -9,7 +9,7 @@
       "info": "Program pengembangan di bidang penjualan dan distribusi: kunjungan outlet, pengembangan jaringan distribusi, pemantauan target penjualan, analisis pasar, dan supervisi tim sales. Pendaftaran melalui portal karier Unair.",
       "deadline": "28 November 2026",
       "iso": "2026-11-28",
-      "status": "Masih buka, tutup besok (khusus alumni Unair)",
+      "status": "Sudah tutup 28 November 2026 (khusus alumni Unair)",
       "link": "https://career.unair.ac.id",
       "sumber": "https://optika.id/2026/11/23/pt-sejati-group-buka-lowongan-kerja-management-trainee-fresh-graduate-unair-bisa-mendaftar/",
       "sektor": "FMCG & Distribusi",
@@ -28,16 +28,16 @@
       "info": "Program pengembangan intensif dengan training dan mentoring di berbagai fungsi perbankan untuk menyiapkan calon pemimpin BCA. Peserta mendapat tunjangan selama pendidikan.",
       "deadline": "30 November 2026, pukul 23.59 WIB",
       "iso": "2026-11-30",
-      "status": "Masih buka (diperpanjang dari 31 Oktober 2026)",
+      "status": "Perlu dicek: tutup hari ini menurut IDN Times; portal resmi BCA tidak bisa dibuka saat update",
       "link": "https://karir.bca.co.id/candidate/id/career/management-development-program-mdp",
-      "sumber": "https://www.temankarir.com/2026/10/lowongan-bca-mdp-wmp-2026.html",
+      "sumber": "https://www.idntimes.com/life/career/lowongan-management-trainee-november-2026-c1c2-01-wdyz2-7wq1rl",
       "sektor": "Perbankan",
       "tags": [
         "S1/S2",
         "IPK ≥ 3,00",
         "Usia ≤ 24 (S1)"
       ],
-      "cek": false
+      "cek": true
     },
     {
       "program": "MUF Management Trainee (MMT) 2027",
@@ -64,11 +64,11 @@
       "tentang": "Bank swasta terbesar di Indonesia berdasarkan aset dan kapitalisasi pasar, dengan layanan perbankan ritel, transaksi, dan korporasi.",
       "syarat": "WNI; mahasiswa tingkat akhir atau fresh graduate; minimal S1 semua jurusan dengan IPK minimal 3,00; usia maksimal 24 tahun untuk S1 dan 26 tahun untuk S2; mampu berbahasa Inggris; berminat pada bidang investasi dan wealth management; memiliki kemampuan analitis dan problem solving; bersedia ditempatkan di seluruh Indonesia.",
       "info": "Program satu tahun di bidang investasi dan wealth management. Lulusan program diangkat sebagai karyawan tetap dan berkarier sebagai Wealth Specialist di kantor cabang BCA.",
-      "deadline": "30 November 2026 (IDN Times menyebut 31 Desember 2026)",
+      "deadline": "30 November 2026 (IDN Times 23 November menyebut 31 Desember 2026)",
       "iso": "2026-11-30",
-      "status": "Perlu dicek: sumber berbeda soal deadline",
+      "status": "Perlu dicek: sumber berbeda soal deadline (30 November vs 31 Desember 2026); kemungkinan tutup hari ini",
       "link": "https://karir.bca.co.id/candidate/id/career/wealth-management-program-wmp",
-      "sumber": "https://www.temankarir.com/2026/10/lowongan-bca-mdp-wmp-2026.html",
+      "sumber": "https://www.idntimes.com/life/career/lowongan-management-trainee-november-2026-c1c2-01-wdyz2-7wq1rl",
       "sektor": "Perbankan",
       "tags": [
         "S1/S2",
