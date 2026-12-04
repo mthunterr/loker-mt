@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "jobs": [
     {
       "program": "Management Trainee Distribution Development",
@@ -283,6 +283,25 @@
         "S1",
         "IPK ≥ 3,00",
         "Maks. 3 thn pengalaman"
+      ],
+      "cek": false
+    },
+    {
+      "program": "Officer Development Program (ODP) Bank Mandiri 2027",
+      "perusahaan": "PT Bank Mandiri (Persero) Tbk (Bank Mandiri)",
+      "tentang": "Bank BUMN terbesar di Indonesia berdasarkan aset, dengan layanan perbankan, investasi, manajemen aset, dan keuangan berkelanjutan.",
+      "syarat": "Lulusan S1 atau S2 dari bidang studi yang relevan; IPK minimal 3,00 (S1) atau 3,20 (S2) skala 4,00; usia maksimal 25 tahun (S1) atau 27 tahun (S2) saat proses seleksi; fasih berbahasa Inggris lisan dan tulisan; kemampuan jejaring dan komunikasi yang baik; tidak memiliki keluarga inti (orang tua atau saudara kandung) yang bekerja di Bank Mandiri, kecuali akan pensiun dalam 1 tahun; lajang, belum pernah menikah, dan bersedia tidak menikah selama tahun pertama program; bersedia ditempatkan di seluruh Indonesia.",
+      "info": "Lima jalur: ODP Information Technology (sub-stream Data, Engineering, Product), Wholesale Banking, Risk Management, Regional Business (rotasi di cabang, kantor area/wilayah, hingga kantor pusat), dan Business Enablers (Human Capital, Keuangan, Akuntansi, Legal). Status karyawan tetap level Officer, kerja dari kantor. Benefit mencakup asuransi kesehatan dan jiwa, bonus kinerja, tunjangan hari raya, program pensiun, serta pelatihan. Bank Mandiri menegaskan rekrutmen tanpa biaya.",
+      "deadline": "31 Juli 2027",
+      "iso": "2027-07-31",
+      "status": "Masih buka",
+      "link": "https://jobs.talentics.id/pt-bank-mandiri-persero-tbk/officer-development-program-bank-mandiri-2027",
+      "sumber": "https://jobs.talentics.id/pt-bank-mandiri-persero-tbk/officer-development-program-bank-mandiri-2027",
+      "sektor": "Perbankan",
+      "tags": [
+        "S1/S2",
+        "IPK ≥ 3,00 (S1)",
+        "Usia ≤ 25 (S1)"
       ],
       "cek": false
     },
