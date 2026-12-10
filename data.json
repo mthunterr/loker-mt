@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "jobs": [
     {
       "program": "Management Development Program (MDP) – BCA MT Program Batch Januari 2027",
@@ -9,7 +9,7 @@
       "info": "Program pengembangan intensif dengan training dan mentoring di berbagai fungsi perbankan untuk menyiapkan calon pemimpin BCA. Peserta mendapat tunjangan selama pendidikan.",
       "deadline": "8 Januari 2027 (menurut Instagram resmi @lifeatbca via RBTV/Disway); portal karir.bca.co.id mencantumkan periode lowongan sampai 31 Desember 2026",
       "iso": "2026-12-31",
-      "status": "Perlu dicek: per 8 Desember 2026 halaman portal karir.bca.co.id menampilkan \"job saat ini tidak tersedia\" (sehari sebelumnya masih ada tombol Daftar); tanggal tutup juga berbeda antara portal (31 Desember 2026) dan pengumuman (8 Januari 2027)",
+      "status": "Perlu dicek: per 10 Desember 2026 halaman portal karir.bca.co.id kembali menampilkan lowongan dengan tombol Daftar (sebelumnya sempat \"job saat ini tidak tersedia\"); tanggal tutup masih berbeda antara portal (31 Desember 2026) dan pengumuman (8 Januari 2027)",
       "link": "https://karir.bca.co.id/candidate/id/career/management-development-program-mdp",
       "sumber": "https://rbtv.disway.id/headline/read/120553/bca-buka-management-trainee-program-2027-ini-syarat-maksimal-usianya",
       "sektor": "Perbankan",
@@ -28,7 +28,7 @@
       "info": "Program satu tahun di bidang investasi dan wealth management. Lulusan program diangkat sebagai karyawan tetap dan berkarier sebagai Wealth Specialist di kantor cabang BCA.",
       "deadline": "8 Januari 2027 (menurut Instagram resmi @lifeatbca via RBTV/Disway); portal karir.bca.co.id mencantumkan periode lowongan sampai 31 Desember 2026",
       "iso": "2026-12-31",
-      "status": "Perlu dicek: per 8 Desember 2026 halaman portal karir.bca.co.id menampilkan \"job saat ini tidak tersedia\" (sehari sebelumnya masih ada tombol Daftar); tanggal tutup juga berbeda antara portal (31 Desember 2026) dan pengumuman (8 Januari 2027)",
+      "status": "Perlu dicek: per 10 Desember 2026 halaman portal karir.bca.co.id kembali menampilkan lowongan dengan tombol Daftar (sebelumnya sempat \"job saat ini tidak tersedia\"); tanggal tutup masih berbeda antara portal (31 Desember 2026) dan pengumuman (8 Januari 2027)",
       "link": "https://karir.bca.co.id/candidate/id/career/wealth-management-program-wmp",
       "sumber": "https://rbtv.disway.id/headline/read/120553/bca-buka-management-trainee-program-2027-ini-syarat-maksimal-usianya",
       "sektor": "Perbankan",
@@ -104,7 +104,7 @@
       "info": "Program pengembangan talenta muda untuk menjadi pemimpin operasional toko ritel di bawah Kawan Lama Group. Kantor pusat di Meruya, Jakarta Barat. Perusahaan menegaskan rekrutmen tanpa biaya.",
       "deadline": "7 Desember 2026 (menurut lokerbumn.com; tidak tercantum di situs karier resmi)",
       "iso": "2026-12-07",
-      "status": "Perlu dicek: deadline 7 Desember 2026 hanya dari lokerbumn.com; situs karier resmi masih menampilkan tombol lamar per 7 Desember 2026 tanpa batas lamar",
+      "status": "Perlu dicek: deadline 7 Desember 2026 hanya dari lokerbumn.com; situs karier resmi masih menampilkan tombol lamar per 10 Desember 2026 tanpa batas lamar",
       "link": "https://karir.kawanlamagroup.com/JobOpenings/Details/VCN2024020025",
       "sumber": "https://karir.kawanlamagroup.com/JobOpenings/Details/VCN2024020025",
       "sektor": "Ritel",
@@ -287,6 +287,25 @@
       "cek": false
     },
     {
+      "program": "Danamon Bankers Trainee (DBT) – Management Trainee Program",
+      "perusahaan": "PT Bank Danamon Indonesia Tbk (Danamon)",
+      "tentang": "Bank swasta nasional yang berdiri sejak 1956, mayoritas dimiliki MUFG Bank dan menaungi Adira Finance, melayani segmen ritel, UKM, dan korporasi.",
+      "syarat": "Lulusan S1 atau S2 dari universitas ternama dalam atau luar negeri; IPK minimal 3,25 skala 4,00; skor TOEFL/IELTS/TOEIC minimal 500/6/550; usia maksimal 23 tahun (S1) atau 25 tahun (S2) untuk lulusan baru, dan 25 tahun (S1) atau 27 tahun (S2) bagi yang memiliki pengalaman kerja maksimal 2 tahun; memiliki motivasi tinggi, berorientasi pada hasil, gigih, dan tangguh; kemampuan analisis, komunikasi, dan interpersonal yang baik; kemampuan bahasa Inggris yang baik.",
+      "info": "Program Management Trainee Bank Danamon untuk menyiapkan pemimpin masa depan di berbagai bisnis, divisi, dan fungsi bank, melalui fase in-class training, on-the-job training, dan project assignment dengan ujian standar minimum. Lokasi Jakarta Selatan. Lowongan resmi diunggah 15 November 2026.",
+      "deadline": "Tidak dicantumkan (lowongan resmi masih aktif)",
+      "iso": null,
+      "status": "Masih buka; deadline tidak dicantumkan (lowongan masih tayang di careers.danamon.co.id per 10 Desember 2026)",
+      "link": "https://careers.danamon.co.id/job/Jakarta-Danamon-Bankers-Trainee/576251201/",
+      "sumber": "https://careers.danamon.co.id/job/Jakarta-Danamon-Bankers-Trainee/576251201/",
+      "sektor": "Perbankan",
+      "tags": [
+        "S1/S2",
+        "IPK ≥ 3,25",
+        "Usia ≤ 23 (S1)"
+      ],
+      "cek": true
+    },
+    {
       "program": "DBC Management Trainee 2027",
       "perusahaan": "DBC Group (Djabesmen Co.)",
       "tentang": "Grup produsen bahan bangunan dengan pengalaman lebih dari 40 tahun, pemilik merek Rucika (pipa PVC), Djabesmen, dan Granito.",
@@ -313,7 +332,7 @@
       "info": "Program Xccelerate+ selama 24 bulan dengan rotasi di Customer Development, Retail Marketing, dan eCommerce, sebagai jalur cepat menuju manajemen bisnis komersial. Fokus pada kanal e-commerce Indonesia: strategi akun marketplace, kampanye dan promosi, live commerce, kreator, dan afiliasi. Lokasi Jakarta, sistem hybrid. Lowongan diunggah 6 Oktober 2026.",
       "deadline": "Tidak dicantumkan (lowongan resmi masih aktif)",
       "iso": null,
-      "status": "Masih buka; deadline tidak dicantumkan (lowongan masih tayang di situs resmi per 30 November 2026)",
+      "status": "Perlu dicek: per 10 Desember 2026 lowongan tidak lagi tampil di jobs.colgate.com (halaman lowongan error dan pencarian \"Xccelerate\" kosong), kemungkinan sudah ditutup",
       "link": "https://jobs.colgate.com/talentcommunity/apply/176128/?locale=en_GB",
       "sumber": "https://jobs.colgate.com/job/Jakarta-Commercial-Management-Trainee-%28eCommerce%29-JK/176128-en_GB/",
       "sektor": "FMCG & Distribusi",
